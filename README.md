@@ -174,3 +174,33 @@ Stages:
 
 The Jenkins configuration has not yet been validated
 on a running Jenkins server.
+
+## Jenkins CI - Validated Execution
+
+Validation date: 2026-12-21
+Build status: SUCCESS
+
+| Metric | Result |
+|---|---:|
+| Synthetic records | 50,000 |
+| JSON files | 730 |
+| Processing errors | 0 |
+| Silver records | 50,000 |
+| Fueling fact records | 50,000 |
+| Movement fact records | 49,095 |
+| Bronze generation | 9.39 s |
+| Silver transformation | 10.60 s |
+| Gold loading | 149.26 s |
+| Total pipeline | 170.26 s |
+| Idempotency test | PASSED |
+| Idempotency test duration | 141.74 s |
+
+The Jenkins pipeline successfully executed the ETL,
+data quality checks, idempotency test and Docker cleanup.
+
+Gold loading represents 87.7% of processing time.
+Batch loading is a potential optimization.
+
+Current CI execution is manually triggered.
+Continuous deployment is not implemented.
+
